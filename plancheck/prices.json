@@ -1,0 +1,23 @@
+{
+  "note": "On-demand list prices, us-east-1, USD. Checked December 2026.",
+  "hourly": {
+    "eks": 0.10,
+    "eks_extended": 0.60,
+    "nat_gateway": 0.045,
+    "public_ipv4": 0.005,
+    "t4g.medium": 0.0336,
+    "m7g.large": 0.0816,
+    "db.t4g.micro": 0.016,
+    "db.m7g.large": 0.168
+  },
+  "gb_month": { "ebs_gp3": 0.08, "rds_gp3": 0.115 },
+  "monthly": { "kms_key": 1.0 },
+  "eks_standard_support_ends": {
+    "1.32": "2026-03-23",
+    "1.33": "2026-07-29",
+    "1.34": "2026-12-02",
+    "1.35": "2027-03-27",
+    "1.36": "2027-08-02",
+    "1.37": "2027-12-01"
+  }
+}
