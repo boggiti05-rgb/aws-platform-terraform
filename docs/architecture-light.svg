@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 812" role="img" aria-labelledby="t" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif">
+<title id="t">Prod design: a VPC over three zones, each with a NAT gateway and a node, plus PostgreSQL with a standby copy in a second zone. Two extra NAT gateways and the standby cost $207 a month.</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3F6E75"/></marker></defs>
+<rect width="1200" height="812" fill="#F3EFE6"/>
+<rect x="451" y="12" width="196" height="46" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="549" y="42" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">Internet gateway</text>
+<rect x="24" y="104" width="944" height="612" rx="12" fill="none" stroke="#17303A" stroke-width="2"/>
+<text x="44" y="136" font-size="20" font-weight="600" text-anchor="start" fill="#17303A">VPC 10.20.0.0/16</text>
+<rect x="150" y="152" width="250" height="544" rx="8" fill="none" stroke="#B9B4A6" stroke-width="1.5" stroke-dasharray="6 6" />
+<text x="164" y="181" font-size="18" font-weight="400" text-anchor="start" fill="#566A70">us-east-1a</text>
+<rect x="424" y="152" width="250" height="544" rx="8" fill="none" stroke="#B9B4A6" stroke-width="1.5" stroke-dasharray="6 6" />
+<text x="438" y="181" font-size="18" font-weight="400" text-anchor="start" fill="#566A70">us-east-1b</text>
+<rect x="698" y="152" width="250" height="544" rx="8" fill="none" stroke="#B9B4A6" stroke-width="1.5" stroke-dasharray="6 6" />
+<text x="712" y="181" font-size="18" font-weight="400" text-anchor="start" fill="#566A70">us-east-1c</text>
+<text x="44" y="262.0" font-size="20" font-weight="600" text-anchor="start" fill="#17303A">Public</text>
+<rect x="162" y="194" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="436" y="194" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="710" y="194" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<text x="44" y="444.0" font-size="20" font-weight="600" text-anchor="start" fill="#17303A">Private</text>
+<rect x="162" y="376" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="436" y="376" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="710" y="376" width="226" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<text x="44" y="630.0" font-size="20" font-weight="600" text-anchor="start" fill="#17303A">Database</text>
+<rect x="162" y="568" width="226" height="112" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="436" y="568" width="226" height="112" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="710" y="568" width="226" height="112" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<rect x="177" y="226" width="196" height="68" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="275.0" y="255" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">NAT gateway</text>
+<text x="275.0" y="280" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">$36.50</text>
+<rect x="177" y="404" width="196" height="68" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="275.0" y="433" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">Node, m7g.large</text>
+<text x="275.0" y="458" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">$63.57</text>
+<path d="M275 404 V300" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="287" y="352" font-size="17" font-weight="400" text-anchor="start" fill="#566A70">out</text>
+<rect x="451" y="226" width="196" height="68" rx="8" fill="#FBE5DD" stroke="#B93A22" stroke-width="2.5"/>
+<text x="549.0" y="255" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">NAT gateway</text>
+<text x="549.0" y="280" font-size="18" font-weight="600" text-anchor="middle" fill="#B93A22">$36.50</text>
+<rect x="451" y="404" width="196" height="68" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="549.0" y="433" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">Node, m7g.large</text>
+<text x="549.0" y="458" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">$63.57</text>
+<path d="M549 404 V300" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="561" y="352" font-size="17" font-weight="400" text-anchor="start" fill="#566A70">out</text>
+<rect x="725" y="226" width="196" height="68" rx="8" fill="#FBE5DD" stroke="#B93A22" stroke-width="2.5"/>
+<text x="823.0" y="255" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">NAT gateway</text>
+<text x="823.0" y="280" font-size="18" font-weight="600" text-anchor="middle" fill="#B93A22">$36.50</text>
+<rect x="725" y="404" width="196" height="68" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="823.0" y="433" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">Node, m7g.large</text>
+<text x="823.0" y="458" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">$63.57</text>
+<path d="M823 404 V300" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="835" y="352" font-size="17" font-weight="400" text-anchor="start" fill="#566A70">out</text>
+<path d="M275 226 V206 " fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M549 226 V206 " fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M823 226 V206 " fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M275 206 V92 H823 V206" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M549 206 V206" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M549 206 V92" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M549 92 V62" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M275 472 V532" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M549 472 V532" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M823 472 V532" fill="none" stroke="#3F6E75" stroke-width="2.5"/>
+<path d="M823 532 H275 V588" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="287" y="557" font-size="17" font-weight="400" text-anchor="start" fill="#566A70">port 5432</text>
+<rect x="177" y="592" width="196" height="68" rx="8" fill="#F3EFE6" stroke="#17303A" stroke-width="1.5"/>
+<text x="275.0" y="621" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">PostgreSQL</text>
+<text x="275.0" y="646" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">$134.14</text>
+<rect x="451" y="592" width="196" height="68" rx="8" fill="#FBE5DD" stroke="#B93A22" stroke-width="2.5"/>
+<text x="549.0" y="621" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">Standby copy</text>
+<text x="549.0" y="646" font-size="18" font-weight="600" text-anchor="middle" fill="#B93A22">$134.14</text>
+<text x="823" y="618" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">spare subnet,</text>
+<text x="823" y="642" font-size="18" font-weight="400" text-anchor="middle" fill="#566A70">ready for failover</text>
+<rect x="1000" y="194" width="176" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<text x="1088" y="224" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">S3 endpoint</text>
+<text x="1088" y="249" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">keeps image pulls</text>
+<text x="1088" y="272" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">off the NAT bill</text>
+<text x="1088" y="295" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">free</text>
+<rect x="1000" y="376" width="176" height="124" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<text x="1088" y="406" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">EKS</text>
+<text x="1088" y="431" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">control plane</text>
+<text x="1088" y="454" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">private API</text>
+<text x="1088" y="477" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">$73</text>
+<rect x="1000" y="568" width="176" height="112" rx="8" fill="#FBF9F4" stroke="#B9B4A6" stroke-width="1.5"/>
+<text x="1088" y="598" font-size="19" font-weight="600" text-anchor="middle" fill="#17303A">KMS key</text>
+<text x="1088" y="623" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">encrypts</text>
+<text x="1088" y="646" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">cluster secrets</text>
+<text x="1088" y="669" font-size="17" font-weight="400" text-anchor="middle" fill="#566A70">$1</text>
+<path d="M1000 438 H926" fill="none" stroke="#3F6E75" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="24" y="740" width="30" height="30" rx="6" fill="#FBE5DD" stroke="#B93A22" stroke-width="2.5"/>
+<text x="68" y="762" font-size="20" font-weight="600" text-anchor="start" fill="#17303A">Only there to survive losing a zone: $207 of $642 a month. Dev leaves these out and costs $178.</text>
+<text x="68" y="792" font-size="17" font-weight="400" text-anchor="start" fill="#566A70">Prod design, us-east-1 list prices per month. Node price includes its disk. Traffic and logs are extra.</text>
+</svg>
