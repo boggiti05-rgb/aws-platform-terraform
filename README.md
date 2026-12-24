@@ -18,6 +18,15 @@ Problems:
 It also fails a plan that would delete or replace a database, open a port other than 80 or 443 to
 the internet, expose or leave unencrypted an RDS instance, or go over budget.
 
+## The prod design
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
+  <img src="docs/architecture-light.svg" alt="Prod design: a VPC over three zones, each with a NAT gateway and a node, plus PostgreSQL with a standby copy in a second zone. Two extra NAT gateways and the standby cost $207 a month." width="100%">
+</picture>
+
+AWS picks which zone holds the main database, so it may not be the first one.
+
 ## What it costs
 
 From the plan check, us-east-1 list prices, before traffic and logs:
@@ -77,6 +86,9 @@ terraform apply tfplan
 
 Set both variables. Without them the API server is private and nobody has admin, not even whoever
 created the cluster.
+
+To take dev down again: `terraform destroy` with the same variables. Prod refuses, because its
+database has deletion protection on.
 
 ## Notes
 
